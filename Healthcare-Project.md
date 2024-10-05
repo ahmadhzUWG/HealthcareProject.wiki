@@ -8,5 +8,4 @@ The purpose of this project is to create a database-driven healthcare management
 Link to product backlog: [Healthcare Wiki](https://docs.google.com/document/d/1acPhyftdZtU9QkiiFjq-_JOyUPuSeYN0hTLvYdFFpPQ)
 
 ## Relational DB Design File
-Link to relational database design file [Design File] 
-(https://coral-roseline-71.tiiny.site/)
+Link to relational database design file [Design File](https://coral-roseline-71.tiiny.site/)
